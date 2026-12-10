@@ -48,7 +48,7 @@
     "@radix-ui/react-tabs": "^1.2.2",
     "@radix-ui/react-toggle": "^1.2.2",
     "@radix-ui/react-toggle-group": "^1.2.2",
-    "@radix-ui/react-tooltip": "^1.4.1",
+    "@radix-ui/react-tooltip": "^1.4.3",
     "@rails/actioncable": "^8.1.401",
     "@sentry/react": "^11.23.0",
     "@tailwindcss/vite": "^4.3.5",
