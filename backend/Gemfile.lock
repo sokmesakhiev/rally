@@ -235,7 +235,7 @@ GEM
       reline (>= 0.4.2)
     jmespath (1.7.0)
     json (2.21.2)
-    jwt (3.5.0)
+    jwt (3.6.0)
       base64
     kamal (2.13.0)
       activesupport (>= 7.0)
@@ -538,7 +538,7 @@ DEPENDENCIES
   googleauth (~> 1.18)
   image_processing (~> 2.3)
   importmap-rails
-  jwt (~> 3.5)
+  jwt (~> 3.6)
   kamal
   pg (~> 1.7)
   puma (>= 5.0)
@@ -644,7 +644,7 @@ CHECKSUMS
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   jmespath (1.7.0) sha256=bc157b11bf3fd676b1156d64370f62c65d9d5a9b5dd827360957f42321d76ca7
   json (2.21.2) sha256=1f1d3b7cf2b3ba1a69beca0bb6db13d5438b80bff3cd54cdaaa620b9b07c1c6a
-  jwt (3.5.0) sha256=ae3eee40256437d0109098107a46c97e7593a39c0f54a2a2dae7eec172eea6ef
+  jwt (3.6.0) sha256=db99c60a03785c1c35aab66a89bb76fdef5d5b9f5273c7ae75af36548eb05cd7
   kamal (2.13.0) sha256=8ba4c3833bfc6e19dd17d4a2fe7c02f2badfaeb32250e5fc4f4460d51821f257
   language_server-protocol (3.17.0.5) sha256=fd1e39a51a28bf3eec959379985a72e296e9f9acfce46f6a79d31ca8760803cc
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
